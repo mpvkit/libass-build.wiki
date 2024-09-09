@@ -1,4 +1,7 @@
 ```
+ass_fontselect_init
+    ass_coretext_add_provider
+    ass_fontconfig_add_provider
 ass_render_frame
 ass_render_event
 ass_shaper_find_runs
